@@ -1,6 +1,6 @@
 # BDMA MongoDB assignments
 
-**Bhavya Arora · Roll 075019 · Section K**
+**Bhavya · Roll 075019 · Section K**
 
 PGDM Big Data Analytics · FORE School of Management
 
