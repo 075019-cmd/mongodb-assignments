@@ -1,0 +1,201 @@
+{
+  "sampleBooking": {
+    "bookingId": "RE00001",
+    "customerId": "CU0497",
+    "branchId": "BR02",
+    "startDate": {
+      "$date": "2025-01-01T00:00:00Z"
+    },
+    "endDate": {
+      "$date": "2025-01-02T00:00:00Z"
+    },
+    "status": "returned",
+    "lines": [
+      {
+        "assetId": "AS082",
+        "dailyRateInr": 500,
+        "days": 1,
+        "lineChargeInr": 500
+      }
+    ],
+    "history": [
+      {
+        "status": "booked",
+        "on": {
+          "$date": "2024-12-30T00:00:00Z"
+        }
+      },
+      {
+        "status": "active",
+        "on": {
+          "$date": "2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "status": "returned",
+        "on": {
+          "$date": "2025-01-02T00:00:00Z"
+        }
+      }
+    ],
+    "quotedInr": 500,
+    "channel": "desk"
+  },
+  "highQuoteReturned": [
+    {
+      "bookingId": "RE00831",
+      "startDate": {
+        "$date": "2025-03-16T00:00:00Z"
+      },
+      "status": "returned",
+      "quotedInr": 17500
+    },
+    {
+      "bookingId": "RE00916",
+      "startDate": {
+        "$date": "2025-03-24T00:00:00Z"
+      },
+      "status": "returned",
+      "quotedInr": 14700
+    },
+    {
+      "bookingId": "RE01850",
+      "startDate": {
+        "$date": "2025-06-16T00:00:00Z"
+      },
+      "status": "returned",
+      "quotedInr": 14250
+    },
+    {
+      "bookingId": "RE00127",
+      "startDate": {
+        "$date": "2025-01-12T00:00:00Z"
+      },
+      "status": "returned",
+      "quotedInr": 13300
+    },
+    {
+      "bookingId": "RE00830",
+      "startDate": {
+        "$date": "2025-03-16T00:00:00Z"
+      },
+      "status": "returned",
+      "quotedInr": 12750
+    }
+  ],
+  "webOrPhone": 1218,
+  "dotNotationDaysAtLeastFive": 252,
+  "extendedLineCount": 141,
+  "extendedLineExamples": [
+    {
+      "bookingId": "RE00008",
+      "lines": [
+        {
+          "assetId": "AS002",
+          "dailyRateInr": 650,
+          "days": 7,
+          "lineChargeInr": 4550
+        }
+      ]
+    },
+    {
+      "bookingId": "RE00014",
+      "lines": [
+        {
+          "assetId": "AS003",
+          "dailyRateInr": 650,
+          "days": 5,
+          "lineChargeInr": 3250
+        }
+      ]
+    },
+    {
+      "bookingId": "RE00019",
+      "lines": [
+        {
+          "assetId": "AS046",
+          "dailyRateInr": 650,
+          "days": 5,
+          "lineChargeInr": 3250
+        }
+      ]
+    }
+  ],
+  "statusCounts": [
+    {
+      "_id": "returned",
+      "bookings": 1771,
+      "quotedInr": 4422500
+    },
+    {
+      "_id": "cancelled",
+      "bookings": 213,
+      "quotedInr": 531350
+    },
+    {
+      "_id": "active",
+      "bookings": 16,
+      "quotedInr": 60650
+    }
+  ],
+  "branchStatus": [
+    {
+      "bookings": 782,
+      "returned": 688,
+      "cancelled": 86,
+      "branchId": "BR01",
+      "city": "Delhi",
+      "cancellationPct": 11
+    },
+    {
+      "bookings": 523,
+      "returned": 461,
+      "cancelled": 56,
+      "branchId": "BR02",
+      "city": "Gurugram",
+      "cancellationPct": 10.71
+    },
+    {
+      "bookings": 460,
+      "returned": 419,
+      "cancelled": 40,
+      "branchId": "BR03",
+      "city": "Noida",
+      "cancellationPct": 8.7
+    },
+    {
+      "bookings": 235,
+      "returned": 203,
+      "cancelled": 31,
+      "branchId": "BR04",
+      "city": "Faridabad",
+      "cancellationPct": 13.19
+    }
+  ],
+  "assetDays": [
+    {
+      "_id": "pressure washer",
+      "bookedAssetDays": 1040
+    },
+    {
+      "_id": "rotary hammer",
+      "bookedAssetDays": 1023
+    },
+    {
+      "_id": "tile cutter",
+      "bookedAssetDays": 1006
+    },
+    {
+      "_id": "wet vacuum",
+      "bookedAssetDays": 980
+    },
+    {
+      "_id": "concrete mixer",
+      "bookedAssetDays": 975
+    },
+    {
+      "_id": "floor sander",
+      "bookedAssetDays": 931
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+collection,field,type,required,meaning_and_rules,units,example,relationship
+invoices,_id,string,yes,"Unique invoice number, optionally C/A-prefixed",,536365,Invoice PK
+invoices,invoiceDate,date,yes,Source wall clock represented with matching UTC label,Timestamp,2010-12-01T08:26:00Z,
+invoices,country,string or null,yes,Source customer country; null if unknown,,United Kingdom,
+invoices,customerId,string or null,yes,"Five-digit known buyer ID, null if unknown",,17850,customers._id
+invoices,kind,string,yes,"sale, cancellation, adjustment. Cancellation uses C prefix.",,sale,
+invoices,eligible,boolean,yes,"Sale/cancellation with at least one signed, positive-priced merchandise line",,true,
+invoices,lines,array<object>,yes,Source lines sharing a consistent invoice header,,[{stockCode: 85123A}],Embedded
+invoices,lines[].stockCode,string or null,yes,Trimmed uppercase source stock code,,85123A,products._id for qualifying product codes
+invoices,lines[].description,string or null,yes,Trimmed source item description; null if absent,,WHITE HANGING HEART T-LIGHT HOLDER,
+invoices,lines[].quantity,int32 or int64,yes,Signed integral quantity,Units,6,
+invoices,lines[].unitPriceTenThousandthsGbp,int32 or int64,yes,"Original price x 10000, exact",GBP x 10000,25500,
+invoices,lines[].merchandise,boolean,yes,Stock code has five digits plus up to three uppercase letters,,true,
+customers,_id,string,yes,Known five-digit source customer ID,,17850,Customer PK
+products,_id,string,yes,Merchandise code,,85123A,Product PK
+products,description,string or null,yes,Most common nonblank line description; alphabetical tie-break,,WHITE HANGING HEART T-LIGHT HOLDER,
+raw_workbook,Invoice,source Excel text/number,yes,Identifier; initial C means cancellation,,536365,Grouped into invoices
+raw_workbook,StockCode,source Excel text/number,no,Item identifier,,85123A,Product code
+raw_workbook,Description,source Excel text,no,Item text,,WHITE HANGING HEART T-LIGHT HOLDER,
+raw_workbook,Quantity,source Excel number,yes,Signed line quantity,Units,6,
+raw_workbook,InvoiceDate,source Excel datetime,yes,Invoice timestamp,Wall time,2010-12-01 08:26,
+raw_workbook,Price,source Excel number,yes,Unit price,GBP,2.55,
+raw_workbook,Customer ID,source Excel text/number,no,Source customer reference,,17850,Customer identifier
+raw_workbook,Country,source Excel text,no,Reported customer country,,United Kingdom,

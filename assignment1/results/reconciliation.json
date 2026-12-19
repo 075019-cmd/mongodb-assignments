@@ -1,0 +1,24 @@
+{
+  "source": "Raw JSONL exports",
+  "passed": 17,
+  "total": 17,
+  "checks": {
+    "collection_counts": true,
+    "booking_ids_unique": true,
+    "reference_integrity": true,
+    "valid_dates_and_rental_lengths": true,
+    "valid_charges": true,
+    "no_overlaps": true,
+    "channel_changes": true,
+    "missing_channel_retention": true,
+    "date_conversion": true,
+    "high_value_audit": true,
+    "status_counts": true,
+    "quoted_totals_by_status": true,
+    "branch_counts_and_rates": true,
+    "asset_days_by_category": true,
+    "embedded_filters": true,
+    "sort_and_limit": true,
+    "logical_channel_filter": true
+  }
+}

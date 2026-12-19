@@ -1,0 +1,41 @@
+{
+  "mongoVersion": "8.0.20",
+  "collectionCounts": {
+    "customers": 4410,
+    "products": 4435,
+    "invoices": 29712
+  },
+  "lineRollup": 565453,
+  "reportRollup": {
+    "_id": null,
+    "invoices": 27383,
+    "lines": 520255
+  },
+  "missingCustomerLinks": 0,
+  "missingProductLinks": 0,
+  "validationCode": 121,
+  "indexes": [
+    {
+      "name": "_id_",
+      "key": {
+        "_id": 1
+      }
+    },
+    {
+      "name": "eligible_1_kind_1_invoiceDate_1",
+      "key": {
+        "eligible": 1,
+        "kind": 1,
+        "invoiceDate": 1
+      }
+    },
+    {
+      "name": "customerId_1_invoiceDate_1__id_1",
+      "key": {
+        "customerId": 1,
+        "invoiceDate": 1,
+        "_id": 1
+      }
+    }
+  ]
+}

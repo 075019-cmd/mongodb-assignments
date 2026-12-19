@@ -1,0 +1,30 @@
+collection,field,type,required,meaning_and_rules,units,example,relationship
+branches,_id,string,yes,BR followed by two digits; unique,,BR01,Branch PK
+branches,city,string,yes,Nonempty city label,,Delhi,
+customers,_id,string,yes,CU followed by four digits; unique,,CU0105,Customer PK
+customers,segment,string,yes,"retail, trade",,retail,
+assets,_id,string,yes,AS followed by three digits; unique,,AS002,Asset PK
+assets,branchId,string,yes,Known home branch,,BR01,branches._id
+assets,category,string,yes,"Concrete mixer, floor sander, pressure washer, rotary hammer, tile cutter, wet vacuum (lowercase)",,pressure washer,
+assets,dailyRateInr,int32,yes,Positive rate,INR per day,650,
+bookings,_id,objectId,yes,MongoDB-generated unique internal ID,,ObjectId,
+bookings,bookingId,string,yes,RE followed by five digits; unique index,,RE00008,Business PK
+bookings,customerId,string,yes,Known customer,,CU0105,customers._id
+bookings,branchId,string,yes,Known branch; matches the line assets' branch,,BR01,branches._id
+bookings,startDate,date,yes,Pickup date; before endDate,UTC midnight,2025-01-01,
+bookings,endDate,date,yes,Scheduled exclusive end,UTC midnight,2025-01-08,
+bookings,status,string,yes,"active, returned, cancelled",,returned,
+bookings,channel,string or null,yes,"web, desk, phone, partner, null (unknown)",,phone,
+bookings,quotedInr,int32,yes,Sum of all line charges; positive,INR,4550,
+bookings,lines,array<object>,yes,One to three distinct assets per booking,,[{assetId: AS002}],Embedded
+bookings,lines[].assetId,string,yes,Allocated serialized asset,,AS002,assets._id
+bookings,lines[].dailyRateInr,int32,yes,Historical per-day quote; positive,INR per day,650,
+bookings,lines[].days,int32,yes,Rental days; generated between 1 and 7,Days,7,
+bookings,lines[].lineChargeInr,int32,yes,Rate x days; positive,INR,4550,
+bookings,history,array<object>,yes,Ordered events; two to three,,[{status: booked}],Embedded
+bookings,history[].status,string,yes,"booked, active, returned, cancelled",,booked,
+bookings,history[].on,date,yes,Event day in chronological order,UTC midnight,2024-12-30,
+raw_bookings,All booking fields,as above,varies,Matches bookings fields except the raw overrides below,,RE00008,Same foreign keys
+raw_bookings,"startDate, endDate, history[].on",string,yes,ISO calendar string,Day,2025-01-01,
+raw_bookings,channel,string,no,Unnormalized labels or absent (unknown),, Phone ,
+workflow_checks,"_id, stage, notes",mixed,test only,Ephemeral test collection. No retained rows.,,crud-demo,

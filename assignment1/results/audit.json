@@ -1,0 +1,158 @@
+{
+  "mongoVersion": "8.0.20",
+  "rawCounts": {
+    "branches": 4,
+    "customers": 600,
+    "assets": 168,
+    "bookings": 2000
+  },
+  "cleanCounts": {
+    "branches": 4,
+    "customers": 600,
+    "assets": 168,
+    "bookings": 2000
+  },
+  "before": {
+    "documents": 2000,
+    "duplicateBookingIdGroups": 0,
+    "duplicateContentGroups": 0,
+    "missingRequiredFields": 0,
+    "channelMissing": 80,
+    "channelNull": 0,
+    "channelEmpty": 0,
+    "channelFormatting": 999,
+    "invalidChannel": 0,
+    "invalidStatus": 0,
+    "nonBsonPickupDate": 2000,
+    "nonIntegerQuote": 0,
+    "invalidDates": 0,
+    "impossibleDateOrder": 0,
+    "invalidLineNumericValues": 0,
+    "lineChargeMismatch": 0,
+    "quoteMismatch": 0,
+    "negativeBookingQuote": 0,
+    "bookingQuoteAbove5000": 233,
+    "invalidLineCount": 0,
+    "duplicateAssetWithinBooking": 0,
+    "invalidHistory": 0,
+    "invalidCustomerReference": 0,
+    "invalidBranchReference": 0,
+    "invalidAssetReference": 0,
+    "wrongAssetBranch": 0,
+    "overlappingAssetBookings": 0
+  },
+  "after": {
+    "documents": 2000,
+    "duplicateBookingIdGroups": 0,
+    "duplicateContentGroups": 0,
+    "missingRequiredFields": 0,
+    "channelMissing": 0,
+    "channelNull": 80,
+    "channelEmpty": 0,
+    "channelFormatting": 0,
+    "invalidChannel": 0,
+    "invalidStatus": 0,
+    "nonBsonPickupDate": 0,
+    "nonIntegerQuote": 0,
+    "invalidDates": 0,
+    "impossibleDateOrder": 0,
+    "invalidLineNumericValues": 0,
+    "lineChargeMismatch": 0,
+    "quoteMismatch": 0,
+    "negativeBookingQuote": 0,
+    "bookingQuoteAbove5000": 233,
+    "invalidLineCount": 0,
+    "duplicateAssetWithinBooking": 0,
+    "invalidHistory": 0,
+    "invalidCustomerReference": 0,
+    "invalidBranchReference": 0,
+    "invalidAssetReference": 0,
+    "wrongAssetBranch": 0,
+    "overlappingAssetBookings": 0
+  },
+  "indexes": [
+    {
+      "name": "_id_",
+      "key": {
+        "_id": 1
+      },
+      "unique": true
+    },
+    {
+      "name": "bookingId_1",
+      "key": {
+        "bookingId": 1
+      },
+      "unique": true
+    },
+    {
+      "name": "status_1_quotedInr_-1_bookingId_1",
+      "key": {
+        "status": 1,
+        "quotedInr": -1,
+        "bookingId": 1
+      },
+      "unique": false
+    },
+    {
+      "name": "lines.assetId_1",
+      "key": {
+        "lines.assetId": 1
+      },
+      "unique": false
+    }
+  ],
+  "indexedQuery": {
+    "returned": 5,
+    "keysExamined": 5,
+    "docsExamined": 5,
+    "plan": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "limitAmount": 5,
+      "inputStage": {
+        "stage": "FETCH",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "keyPattern": {
+            "status": 1,
+            "quotedInr": -1,
+            "bookingId": 1
+          },
+          "indexName": "status_1_quotedInr_-1_bookingId_1",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "status": [],
+            "quotedInr": [],
+            "bookingId": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "status": [
+              "[\"returned\", \"returned\"]"
+            ],
+            "quotedInr": [
+              "[inf.0, 5000]"
+            ],
+            "bookingId": [
+              "[MinKey, MaxKey]"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "controlledTests": {
+    "invalidStatusRejection": 121,
+    "duplicateKeyRejection": 11000,
+    "inserted": 1,
+    "setAndPushModified": 1,
+    "pullModified": 1,
+    "deleted": 1,
+    "scratchRemaining": 0
+  }
+}

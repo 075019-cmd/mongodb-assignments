@@ -1,0 +1,19 @@
+check,observed_count,action,runnable_check
+all_workbook_rows,1067371,Retain complete original workbook.,assignment2/scripts/prepare.py
+outside_load_window,499429,Exclude from analysis scope; keep in original workbook.,assignment2/scripts/prepare.py
+invalid_source_dates,0,Exclude unparsable timestamp rows from staging.,assignment2/scripts/prepare.py
+rows_in_scope,567942,Profile December 2009 through December 2010.,assignment2/scripts/prepare.py
+report_year_raw_rows,522714,Record calendar 2010 source row count before cleaning.,assignment2/scripts/prepare.py
+invalid_invoice_rows_excluded,0,Exclude unrecognized invoice numbers.,assignment2/scripts/prepare.py
+invalid_quantity_or_price_rows_excluded,0,Exclude non-integral quantity or unrepresentable price.,assignment2/scripts/prepare.py
+conflicting_invoice_rows_excluded,2489,Exclude the complete affected invoice.,assignment2/scripts/prepare.py
+rows_with_trimmed_text,107964,Trim text and preserve the line.,assignment2/scripts/prepare.py
+rows_with_missing_customer,123558,Retain source line. Set unknown ID to null unless the invoice header resolves it.,assignment2/scripts/prepare.py
+rows_with_missing_description,3053,Retain line; use explicit null description.,assignment2/scripts/prepare.py
+rows_with_missing_country,0,Retain line; use explicit null country if no invoice-level value exists.,assignment2/scripts/prepare.py
+exact_repeat_rows_retained,29567,Keep lines with identical raw values; test SKU sensitivity separately.,assignment2/scripts/prepare.py
+nonpositive_price_rows_retained,3963,Retain for audit; these amounts do not qualify a trade invoice.,assignment2/scripts/prepare.py
+negative_quantity_rows_retained,13124,Retain signed values; only eligible cancellation trade lines use negative units.,assignment2/scripts/prepare.py
+non_merchandise_code_rows_retained,3297,Retain but exclude from the identifying trade-line rule.,assignment2/scripts/prepare.py
+clean_invoice_lines,565453,Verify staged embedded lines against MongoDB totals.,assignment2/scripts/prepare.py
+clean_invoices,29712,Write one clean document per invoice.,assignment2/scripts/prepare.py

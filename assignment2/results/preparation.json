@@ -1,0 +1,35 @@
+{
+  "source": "https://doi.org/10.24432/C5CG6D",
+  "source_file": "online_retail_II.xlsx",
+  "source_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "load_window_inclusive_exclusive": [
+    "2009-12-01T00:00:00",
+    "2011-01-01T00:00:00"
+  ],
+  "report_window_inclusive_exclusive": [
+    "2010-01-01T00:00:00",
+    "2011-01-01T00:00:00"
+  ],
+  "counts": {
+    "all_workbook_rows": 1067371,
+    "clean_invoice_lines": 565453,
+    "clean_invoices": 29712,
+    "conflicting_invoice_rows_excluded": 2489,
+    "conflicting_invoices_excluded": 41,
+    "customer_documents": 4410,
+    "exact_repeat_rows_retained": 29567,
+    "negative_quantity_rows_retained": 13124,
+    "non_merchandise_code_rows_retained": 3297,
+    "nonpositive_price_rows_retained": 3963,
+    "outside_load_window": 499429,
+    "product_documents": 4435,
+    "report_year_raw_rows": 522714,
+    "rows_in_scope": 567942,
+    "rows_with_missing_customer": 123558,
+    "rows_with_missing_description": 3053,
+    "rows_with_trimmed_text": 107964,
+    "workbook_rows_Year 2009-2010": 525461,
+    "workbook_rows_Year 2010-2011": 541910,
+    "zero_quantity_rows_retained": 0
+  }
+}

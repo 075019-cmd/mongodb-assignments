@@ -1,0 +1,58 @@
+{
+  "source": "Cleaned JSONL independently processed with Python control flow",
+  "passed": 18,
+  "total": 18,
+  "checks": {
+    "source_window_reconciles": true,
+    "cleaning_counts_reconcile": true,
+    "all_staged_lines": true,
+    "cleaned_report_window": true,
+    "all_collections_and_unique_keys": true,
+    "no_orphans": true,
+    "independently_derived_invoice_eligibility": true,
+    "eligible_invoice_totals_and_id_coverage": true,
+    "cancellation_product_join_units_and_value": true,
+    "repeat_overall": true,
+    "cancellation_overall": true,
+    "repeat_month": true,
+    "cancellation_month": true,
+    "repeat_market": true,
+    "cancellation_market": true,
+    "market_floor_50": true,
+    "market_floor_100": true,
+    "market_floor_200": true
+  },
+  "baseline_december_2009_sale_invoices_with_id": 1496,
+  "product_duplicate_sensitivity": {
+    "top_five_original": [
+      "22423",
+      "22138",
+      "79323W",
+      "21232",
+      "21843"
+    ],
+    "top_five_with_repeated_lines_suppressed": [
+      {
+        "stockCode": "22423",
+        "flaggedLines": 174
+      },
+      {
+        "stockCode": "22138",
+        "flaggedLines": 163
+      },
+      {
+        "stockCode": "79323W",
+        "flaggedLines": 123
+      },
+      {
+        "stockCode": "21232",
+        "flaggedLines": 116
+      },
+      {
+        "stockCode": "21843",
+        "flaggedLines": 101
+      }
+    ],
+    "lines_suppressed": 342
+  }
+}

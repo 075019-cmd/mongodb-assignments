@@ -1,0 +1,28 @@
+check,raw_booking_count_or_groups,clean_booking_count_or_groups,action,runnable_check
+documents,2000,2000,Audit complete; no change needed.,assignment1/scripts/audit.js
+duplicateBookingIdGroups,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+duplicateContentGroups,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+missingRequiredFields,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+channelMissing,80,0,Set explicit BSON null; preserve booking.,assignment1/scripts/audit.js
+channelNull,0,80,Represent unspecified values explicitly; preserve booking.,assignment1/scripts/audit.js
+channelEmpty,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+channelFormatting,999,0,Trim and lowercase strings.,assignment1/scripts/audit.js
+invalidChannel,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidStatus,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+nonBsonPickupDate,2000,0,"Convert pickup, planned end and events to BSON dates.",assignment1/scripts/audit.js
+nonIntegerQuote,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidDates,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+impossibleDateOrder,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidLineNumericValues,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+lineChargeMismatch,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+quoteMismatch,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+negativeBookingQuote,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+bookingQuoteAbove5000,233,233,Check arithmetic and retain valid high quotes.,assignment1/scripts/audit.js
+invalidLineCount,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+duplicateAssetWithinBooking,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidHistory,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidCustomerReference,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidBranchReference,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+invalidAssetReference,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+wrongAssetBranch,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
+overlappingAssetBookings,0,0,Audit complete; no change needed.,assignment1/scripts/audit.js
