@@ -13,4 +13,4 @@ Big Data Management and Analytics
 
 The analyses ran in MongoDB Community 8.0.20 using mongosh 2.5.10 and Python 3.12. Compass 1.49.12 is the source of local execution screenshots. See the [course checklist](CHECKLIST.md), [viva guide](VIVA.md) and [professor's instructions](https://github.com/aditya-dua/BDMA/blob/main/assignments.html).
 
-**AI use.** OpenAI Codex assisted with project planning, synthetic data generation, code, tests, interpretation, and report preparation.
+AI Disclosure: I used ChatGPT to assist me during the assignment wherever needed. I am responsible for the final submission and the results presented.
